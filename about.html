@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en-ZA" class="bg-[#000000] text-[#F5F5F5] scroll-smooth antialiased">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | KB Plumbing - Expert Plumbers in Randburg, Gauteng</title>
+    <meta name="description" content="Discover KB Plumbing, Randburg's premier PIRB registered plumbing experts since 2016. Meet our dedicated team providing reliable, high-quality plumbing services across Gauteng.">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="About Us | KB Plumbing - Expert Plumbers in Randburg">
+    <meta property="og:description" content="Discover KB Plumbing, Randburg's premier PIRB registered plumbing experts since 2016. Meet our dedicated team providing reliable, high-quality plumbing services across Gauteng.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.kbplumbing.co.za/about.html">
+    <meta property="og:image" content="https://res.cloudinary.com/db7ddka03/raw/upload/v1773820291/f40oqluesd8eepmaggxq.png">
+    <meta property="og:locale" content="en_ZA">
+    <meta property="og:site_name" content="KB Plumbing">
+
+    <!-- Local SEO Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "PlumbingService",
+        "name": "KB Plumbing",
+        "url": "https://www.kbplumbing.co.za",
+        "logo": "https://res.cloudinary.com/db7ddka03/raw/upload/v1773820291/f40oqluesd8eepmaggxq.png",
+        "image": "https://res.cloudinary.com/db7ddka03/raw/upload/v1773820291/f40oqluesd8eepmaggxq.png",
+        "description": "Discover KB Plumbing, Randburg's premier PIRB registered plumbing experts since 2016. Meet our dedicated team providing reliable, high-quality plumbing services across Gauteng.",
+        "telephone": "0760951537",
+        "email": "info@company.co.za",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Randburg",
+          "addressRegion": "Gauteng",
+          "addressCountry": "ZA"
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Kobus Barnard"
+        },
+        "foundingDate": "2016-06",
+        "areaServed": "Gauteng",
+        "priceRange": "ZAR"
+      }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#C0C0C0',
+              secondary: '#808080',
+              accent: '#FFFFFF',
+              dark: '#000000',
+              light: '#F5F5F5'
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Syne', 'sans-serif']
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #000000;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #333333;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #555555;
+      }
+    </style>
+  </head>
+  <body class="font-sans selection:bg-[#C0C0C0] selection:text-[#000000] overflow-x-hidden">
+    
+    <header class="fixed w-full z-50 top-0 transition-all duration-300 bg-[#000000]/90 md:bg-[#000000]/70 backdrop-blur-2xl border-b border-white/10">
+      <div class="container mx-auto px-6 h-20 md:h-24 flex items-center justify-between">
+        <a href="index.html" class="flex items-center relative z-10 hover:opacity-80 transition-opacity">
+          <img src="http://res.cloudinary.com/db7ddka03/raw/upload/v1773820291/f40oqluesd8eepmaggxq.png" alt="KB Plumbing - Expert Randburg Plumbers Official Logo" class="h-8 sm:h-10 md:h-12 w-auto mix-blend-lighten filter grayscale contrast-125 brightness-150">
+        </a>
+        <nav class="hidden md:flex space-x-8 text-sm font-semibold">
+          <a href="index.html" class="text-white hover:text-accent transition-colors">Home</a>
+          <a href="about.html" class="text-white hover:text-accent transition-colors">About Us</a>
+          <a href="services.html" class="text-white hover:text-accent transition-colors">Services</a>
+          <a href="emergency.html" class="text-white hover:text-accent transition-colors">Emergency & Leak Detection</a>
+          <a href="contact.html" class="text-white hover:text-accent transition-colors">Contact Us</a>
+        </nav>
+        <button id="mobile-menu-btn" class="md:hidden text-white relative z-10 focus:outline-none" aria-label="Toggle Mobile Menu">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+      
+      <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-[#000000]/95 backdrop-blur-xl border-b border-white/10 flex-col py-6 px-6 gap-6 shadow-2xl">
+        <a href="index.html" class="text-white hover:text-accent transition-colors text-lg font-semibold">Home</a>
+        <a href="about.html" class="text-white hover:text-accent transition-colors text-lg font-semibold">About Us</a>
+        <a href="services.html" class="text-white hover:text-accent transition-colors text-lg font-semibold">Services</a>
+        <a href="emergency.html" class="text-white hover:text-accent transition-colors text-lg font-semibold">Emergency & Leak Detection</a>
+        <a href="contact.html" class="text-white hover:text-accent transition-colors text-lg font-semibold">Contact Us</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="pt-32 pb-16 md:pt-40 md:pb-20 bg-[#000000] relative overflow-hidden border-b border-white/10">
+        <div class="absolute top-0 right-0 w-[50vw] h-[50vw] bg-[#808080] mix-blend-screen blur-[120px] opacity-10 rounded-full pointer-events-none -translate-y-1/2 translate-x-1/3"></div>
+        <div class="container mx-auto px-6 relative z-10">
+          <div class="flex flex-col items-start">
+            <div class="flex items-center gap-2 text-xs md:text-sm font-mono text-[#808080] uppercase tracking-widest mb-6">
+              <a href="index.html" class="hover:text-white transition-colors">Home</a>
+              <span>/</span>
+              <span class="text-white">About Us</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-7xl font-display font-black text-transparent bg-clip-text bg-gradient-to-r from-[#FFFFFF] to-[#808080] tracking-tighter uppercase drop-shadow-lg">
+              Our Genesis
+            </h1>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 md:py-28 bg-[#020202] relative">
+        <div class="container mx-auto px-6">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+            <div class="col-span-1 md:col-span-12 lg:col-span-5">
+              <h2 class="text-3xl md:text-5xl font-display font-bold text-white mb-6 tracking-tight">
+                Forged in <span class="text-[#808080]">Randburg.</span>
+              </h2>
+              <p class="text-[#C0C0C0] text-base md:text-lg font-light leading-relaxed mb-6">
+                Established in June 2016 by Managing Director Kobus Barnard, KB Plumbing was founded on a singular premise: to elevate the standard of plumbing across Gauteng.
+              </p>
+              <p class="text-[#808080] font-light leading-relaxed text-sm md:text-base">
+                From a dedicated local operation to an industry-leading collective, our trajectory is defined by unwavering technical precision and a steadfast commitment to the communities and commercial sectors we serve.
+              </p>
+            </div>
+            <div class="col-span-1 md:col-span-12 lg:col-span-7 relative">
+              <div class="w-full aspect-video border border-white/10 rounded-[2rem] bg-[#050505] flex items-center justify-center overflow-hidden relative group">
+                <div class="absolute inset-0 bg-gradient-to-tr from-[#111111] to-[#000000] opacity-50"></div>
+                <div class="absolute w-[200%] h-[200%] bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PHBhdGggZD0iTTAgMGg0MHY0MEgweiIgZmlsbD0ibm9uZSIvPjxwb2x5Z29uIHBvaW50cz0iMCAwIDQwIDQwIDQwIDAgMCA0MCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjAyKSIvPjwvc3ZnPg==')] opacity-20"></div>
+                <span class="font-display font-black text-6xl md:text-8xl text-transparent bg-clip-text bg-gradient-to-b from-[#333333] to-[#000000] tracking-tighter z-10">
+                  EST 2016
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 md:py-28 bg-[#000000] border-t border-white/10">
+        <div class="container mx-auto px-6">
+          <h2 class="text-3xl md:text-5xl font-display font-bold text-white mb-12 md:mb-16 text-center tracking-tight">
+            The Core <span class="text-[#808080]">Philosophy.</span>
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+            <div class="p-8 md:p-10 border border-white/10 bg-[#050505] rounded-[2rem] hover:border-[#C0C0C0]/50 transition-all duration-500 hover:-translate-y-2">
+              <span class="text-[#808080] text-xs font-mono mb-6 block tracking-widest uppercase">01 / Trust</span>
+              <h3 class="text-2xl md:text-3xl font-display font-bold text-white mb-4">Unwavering Reliability</h3>
+              <p class="text-[#808080] text-sm md:text-base leading-relaxed">
+                Our word is as robust as our installations. We build long-term partnerships based on transparent communication, dependable execution, and absolute trustworthiness in every interaction.
+              </p>
+            </div>
+            <div class="p-8 md:p-10 border border-white/10 bg-[#050505] rounded-[2rem] hover:border-[#C0C0C0]/50 transition-all duration-500 hover:-translate-y-2">
+              <span class="text-[#808080] text-xs font-mono mb-6 block tracking-widest uppercase">02 / Standard</span>
+              <h3 class="text-2xl md:text-3xl font-display font-bold text-white mb-4">Elite Workmanship</h3>
+              <p class="text-[#808080] text-sm md:text-base leading-relaxed">
+                We execute with exclusively high-quality materials and exacting installation protocols. Our craftsmanship guarantees structural longevity and superior performance for your infrastructure.
+              </p>
+            </div>
+            <div class="p-8 md:p-10 border border-white/10 bg-[#050505] rounded-[2rem] hover:border-[#C0C0C0]/50 transition-all duration-500 hover:-translate-y-2">
+              <span class="text-[#808080] text-xs font-mono mb-6 block tracking-widest uppercase">03 / Protocol</span>
+              <h3 class="text-2xl md:text-3xl font-display font-bold text-white mb-4">Absolute Safety</h3>
+              <p class="text-[#808080] text-sm md:text-base leading-relaxed">
+                Strict adherence to national safety codes and PIRB regulations protects both our operatives and your property at every phase of the project, eliminating operational risk.
+              </p>
+            </div>
+            <div class="p-8 md:p-10 border border-white/10 bg-[#050505] rounded-[2rem] hover:border-[#C0C0C0]/50 transition-all duration-500 hover:-translate-y-2">
+              <span class="text-[#808080] text-xs font-mono mb-6 block tracking-widest uppercase">04 / Agility</span>
+              <h3 class="text-2xl md:text-3xl font-display font-bold text-white mb-4">Rapid Response</h3>
+              <p class="text-[#808080] text-sm md:text-base leading-relaxed">
+                Time-critical infrastructure failures demand immediate action. Our logistics and emergency units are optimized for swift, decisive intervention around the clock.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 md:py-28 bg-[#020202] relative border-t border-white/10 overflow-hidden">
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.02] overflow-hidden select-none">
+          <span class="text-[20vw] font-display font-black whitespace-nowrap">EXPERTISE</span>
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+          <h2 class="text-3xl md:text-5xl font-display font-bold text-white mb-12 md:mb-16 tracking-tight">
+            The <span class="text-[#808080]">Architects.</span>
+          </h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="group relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#050505] p-8 min-h-[320px] flex flex-col justify-end hover:border-white/30 transition-all duration-500">
+              <div class="absolute top-0 right-0 w-32 h-32 bg-[#FFFFFF]/5 rounded-full blur-[40px] group-hover:bg-[#FFFFFF]/10 transition-colors"></div>
+              <h3 class="text-2xl font-display font-bold text-white mb-1 relative z-10">Kobus Barnard</h3>
+              <p class="text-[#C0C0C0] font-mono text-xs tracking-widest uppercase relative z-10">Director / Founder</p>
+              <div class="w-8 h-[1px] bg-white/20 mt-5 mb-5 relative z-10"></div>
+              <p class="text-[#808080] text-sm relative z-10 font-light">
+                The visionary behind KB Plumbing, ensuring operational excellence and strategic growth since 2016.
+              </p>
+            </div>
+            <div class="group relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#050505] p-8 min-h-[320px] flex flex-col justify-end hover:border-white/30 transition-all duration-500">
+              <div class="absolute top-0 right-0 w-32 h-32 bg-[#C0C0C0]/5 rounded-full blur-[40px] group-hover:bg-[#C0C0C0]/10 transition-colors"></div>
+              <h3 class="text-2xl font-display font-bold text-white mb-1 relative z-10">Luckmore Baradze</h3>
+              <p class="text-[#C0C0C0] font-mono text-xs tracking-widest uppercase relative z-10">Licensed & Solar Qualified</p>
+              <div class="w-8 h-[1px] bg-white/20 mt-5 mb-5 relative z-10"></div>
+              <p class="text-[#808080] text-sm relative z-10 font-light">
+                PIRB registered master of advanced thermal, geyser, and sustainable water heating systems.
+              </p>
+            </div>
+            <div class="group relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#050505] p-8 min-h-[320px] flex flex-col justify-end hover:border-white/30 transition-all duration-500">
+              <h3 class="text-2xl font-display font-bold text-white mb-1 relative z-10">Stephan Mpofu</h3>
+              <p class="text-[#C0C0C0] font-mono text-xs tracking-widest uppercase relative z-10">Plumber</p>
+              <div class="w-8 h-[1px] bg-white/20 mt-5 mb-5 relative z-10"></div>
+              <p class="text-[#808080] text-sm relative z-10 font-light">
+                Precision installer specializing in complex diagnostics, general maintenance, and structural retrofitting.
+              </p>
+            </div>
+            <div class="group relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#050505] p-8 min-h-[320px] flex flex-col justify-end hover:border-white/30 transition-all duration-500">
+              <h3 class="text-2xl font-display font-bold text-white mb-1 relative z-10">Ethan Barnard</h3>
+              <p class="text-[#C0C0C0] font-mono text-xs tracking-widest uppercase relative z-10">Apprentice</p>
+              <div class="w-8 h-[1px] bg-white/20 mt-5 mb-5 relative z-10"></div>
+              <p class="text-[#808080] text-sm relative z-10 font-light">
+                The next generation of engineering talent, absorbing the elite KB standard and rigorous safety protocols.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 md:py-28 bg-[#000000] border-t border-white/10 relative">
+        <div class="absolute top-1/2 left-0 -translate-y-1/2 w-[30vw] h-[30vw] bg-[#C0C0C0] mix-blend-screen blur-[150px] opacity-10 rounded-full pointer-events-none"></div>
+        <div class="container mx-auto px-6 relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <div>
+              <h2 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6 tracking-tighter">
+                The <span class="text-[#808080]">KB Difference.</span>
+              </h2>
+              <p class="text-[#C0C0C0] text-base md:text-lg font-light leading-relaxed mb-8 md:mb-10">
+                We operate on a low-risk, high-reward paradigm for our clients. By investing heavily in compliance, ongoing training, and comprehensive security, we eliminate the variables typically associated with contractors.
+              </p>
+              <ul class="space-y-6 md:space-y-8">
+                <li class="flex items-start gap-4 md:gap-5">
+                  <div class="w-6 h-6 md:w-8 md:h-8 rounded-full border border-white/20 flex items-center justify-center shrink-0 mt-1">
+                    <div class="w-2 h-2 md:w-3 md:h-3 bg-white rounded-full"></div>
+                  </div>
+                  <div>
+                    <h4 class="text-white font-display font-bold text-lg md:text-xl">R10 Million Liability</h4>
+                    <p class="text-[#808080] text-sm md:text-base mt-1 font-light">
+                      Massive insurance coverage safeguarding high-value residential, commercial, and architectural properties.
+                    </p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-4 md:gap-5">
+                  <div class="w-6 h-6 md:w-8 md:h-8 rounded-full border border-white/20 flex items-center justify-center shrink-0 mt-1">
+                    <div class="w-2 h-2 md:w-3 md:h-3 bg-[#C0C0C0] rounded-full"></div>
+                  </div>
+                  <div>
+                    <h4 class="text-white font-display font-bold text-lg md:text-xl">Community-Centric</h4>
+                    <p class="text-[#808080] text-sm md:text-base mt-1 font-light">
+                      Deep roots in Randburg mean we understand the local infrastructure intricacies, delivering tailored problem-solving.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+            <div class="relative mt-8 lg:mt-0">
+              <div class="w-full h-full border border-white/10 rounded-[2rem] p-8 md:p-12 bg-gradient-to-br from-[#111111] to-[#000000] shadow-[0_0_50px_rgba(255,255,255,0.02)]">
+                <h3 class="text-2xl md:text-3xl font-display font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#FFFFFF] to-[#808080] mb-6">
+                  Zero Compromise.
+                </h3>
+                <p class="text-[#808080] leading-relaxed font-light italic text-base md:text-lg border-l-2 border-[#333333] pl-6 mb-8">
+                  "Our mandate is simple: executing perfect flow and structural integrity on every single call-out. There is no acceptable margin for error when it comes to the safety and functionality of your property."
+                </p>
+                <div class="flex items-center gap-4">
+                  <div class="w-10 h-[1px] bg-[#C0C0C0]"></div>
+                  <p class="text-white font-mono text-xs md:text-sm tracking-widest uppercase">Kobus Barnard</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 md:py-28 bg-[#050505] border-t border-white/10 text-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PHBhdGggZD0iTTAgMGg0MHY0MEgweiIgZmlsbD0ibm9uZSIvPjxwb2x5Z29uIHBvaW50cz0iMCAwIDQwIDQwIDQwIDAgMCA0MCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjAxKSIvPjwvc3ZnPg==')] opacity-50 pointer-events-none"></div>
+        <div class="container mx-auto px-6 relative z-10 max-w-4xl">
+          <h2 class="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6 tracking-tighter">
+            Forge a Partnership.
+          </h2>
+          <p class="text-[#C0C0C0] text-base md:text-lg font-light mb-10 md:mb-12 leading-relaxed">
+            Whether you require an immediate emergency intervention or seek a long-term commercial maintenance contract, our elite operatives are standing by to engineer your solution.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-6">
+            <a href="contact.html" class="px-8 py-5 bg-[#FFFFFF] text-[#000000] font-bold uppercase tracking-[0.2em] text-xs md:text-sm rounded-none hover:bg-[#C0C0C0] transition-colors duration-500 shadow-[0_0_30px_rgba(255,255,255,0.1)] w-full sm:w-auto">
+              Initiate Contact
+            </a>
+            <a href="emergency.html" class="px-8 py-5 border border-white/20 text-white font-bold uppercase tracking-[0.2em] text-xs md:text-sm rounded-none hover:bg-[#111111] transition-colors duration-500 w-full sm:w-auto">
+              Emergency Protocol
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pt-24 md:pt-32 pb-12 bg-[#000000] border-t border-white/10 overflow-hidden relative">
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[100vw] md:w-[80vw] h-[50vh] bg-gradient-to-t from-[#C0C0C0]/5 to-transparent blur-[120px] pointer-events-none"></div>
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-24 md:mb-32">
+          <div class="col-span-1 md:col-span-12 lg:col-span-6">
+            <h2 class="text-5xl sm:text-6xl md:text-[7rem] font-display font-black text-white mb-8 md:mb-10 tracking-tighter leading-[0.9]">
+              LET'S TALK<br>PLUMBING.
+            </h2>
+            <a href="tel:0760951537" class="inline-block text-3xl sm:text-4xl md:text-6xl font-display font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#FFFFFF] to-[#808080] hover:to-[#FFFFFF] transition-all duration-500 mb-4">
+              076 095 1537
+            </a>
+          </div>
+          <div class="col-span-1 md:col-span-6 lg:col-span-3 flex flex-col gap-6 mt-4">
+            <h4 class="text-xs font-mono text-[#808080] uppercase tracking-[0.3em]">Location</h4>
+            <p class="text-base md:text-xl text-[#F5F5F5] font-light leading-relaxed">
+              Randburg,<br>Gauteng,<br>South Africa
+            </p>
+            <h4 class="text-xs font-mono text-[#808080] uppercase tracking-[0.3em] mt-4 md:mt-8">Digital</h4>
+            <a href="mailto:info@company.co.za" class="text-base md:text-xl text-[#F5F5F5] font-light hover:text-[#C0C0C0] transition-colors break-all">
+              info@company.co.za
+            </a>
+          </div>
+          <div class="col-span-1 md:col-span-6 lg:col-span-3 flex flex-col gap-6 mt-4">
+            <h4 class="text-xs font-mono text-[#808080] uppercase tracking-[0.3em]">Navigation</h4>
+            <div class="flex flex-col gap-4">
+              <nav class="hidden md:flex flex-col space-y-4 text-sm font-semibold">
+                <a href="index.html" class="text-white hover:text-accent transition-colors">Home</a>
+                <a href="about.html" class="text-white hover:text-accent transition-colors">About Us</a>
+                <a href="services.html" class="text-white hover:text-accent transition-colors">Services</a>
+                <a href="emergency.html" class="text-white hover:text-accent transition-colors">Emergency & Leak Detection</a>
+                <a href="contact.html" class="text-white hover:text-accent transition-colors">Contact Us</a>
+              </nav>
+              <div class="md:hidden flex flex-col gap-4 text-sm font-semibold">
+                <a href="index.html" class="text-white hover:text-[#C0C0C0] transition-colors">Home</a>
+                <a href="about.html" class="text-white hover:text-[#C0C0C0] transition-colors">About Us</a>
+                <a href="services.html" class="text-white hover:text-[#C0C0C0] transition-colors">Services</a>
+                <a href="emergency.html" class="text-white hover:text-[#C0C0C0] transition-colors">Emergency & Leak Detection</a>
+                <a href="contact.html" class="text-white hover:text-[#C0C0C0] transition-colors">Contact Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+          <img src="http://res.cloudinary.com/db7ddka03/raw/upload/v1773820291/f40oqluesd8eepmaggxq.png" alt="KB Plumbing Official Logo - Expert Plumbers Footer" class="h-6 sm:h-8 w-auto mix-blend-lighten filter grayscale opacity-40 hover:opacity-100 transition-opacity duration-500">
+          <p class="text-[10px] sm:text-xs font-mono text-[#808080] tracking-widest uppercase text-center md:text-left">
+            © 2024 KB Plumbing. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        gsap.registerPlugin(ScrollTrigger);
+        
+        const bannerH1 = document.querySelector('main section:first-child h1');
+        const bannerNav = document.querySelector('main section:first-child .flex-col > div');
+        
+        if(bannerH1) {
+          gsap.fromTo(bannerH1, { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 1, delay: 0.1, ease: 'power3.out' });
+        }
+        
+        if(bannerNav) {
+          gsap.fromTo(bannerNav, { y: 10, opacity: 0 }, { y: 0, opacity: 1, duration: 1, delay: 0.3, ease: 'power3.out' });
+        }
+        
+        gsap.utils.toArray('main section').forEach((sec, i) => {
+          if(i > 0) {
+            const elements = sec.querySelectorAll('h2, h3, p, .grid > div, ul > li');
+            if(elements.length) {
+              gsap.fromTo(elements, { y: 30, opacity: 0 }, { 
+                scrollTrigger: { trigger: sec, start: 'top 80%' }, 
+                y: 0, 
+                opacity: 1, 
+                duration: 0.8, 
+                stagger: 0.1, 
+                ease: 'power3.out' 
+              });
+            }
+          }
+        });
+        
+        const s3BgText = document.querySelector('.select-none span');
+        if (s3BgText) {
+          gsap.to(s3BgText, { 
+            xPercent: -15, 
+            scrollTrigger: { 
+              trigger: s3BgText.closest('section'), 
+              start: 'top bottom', 
+              end: 'bottom top', 
+              scrub: 1 
+            }
+          });
+        }
+        
+        const footer = document.querySelector('footer');
+        if (footer) {
+          const fTitle = footer.querySelector('h2');
+          if (fTitle) {
+            gsap.fromTo(fTitle, { y: 50, opacity: 0, clipPath: 'inset(100% 0 0 0)' }, { 
+              scrollTrigger: { trigger: footer, start: 'top 80%' }, 
+              y: 0, 
+              opacity: 1, 
+              clipPath: 'inset(0% 0 0 0)', 
+              duration: 1.5, 
+              ease: 'power4.out' 
+            });
+          }
+          const fDetails = footer.querySelectorAll('.mt-4, a[href^="tel:"]');
+          if (fDetails.length) {
+            gsap.fromTo(fDetails, { y: 20, opacity: 0 }, { 
+              scrollTrigger: { trigger: footer, start: 'top 70%' }, 
+              y: 0, 
+              opacity: 1, 
+              duration: 1, 
+              stagger: 0.1, 
+              ease: 'power3.out' 
+            });
+          }
+        }
+        
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        
+        if (btn && menu) {
+          const links = menu.querySelectorAll('a');
+          gsap.set(menu, { clipPath: 'inset(0 0 100% 0)', display: 'none' });
+          gsap.set(links, { y: 30, opacity: 0 });
+          
+          const menuTl = gsap.timeline({ paused: true, reversed: true });
+          menuTl.to(menu, { display: 'flex', clipPath: 'inset(0 0 0% 0)', duration: 0.6, ease: 'power4.inOut' })
+                .to(links, { y: 0, opacity: 1, duration: 0.4, stagger: 0.05, ease: 'power3.out' }, '-=0.2');
+          
+          btn.addEventListener('click', () => {
+            menu.classList.remove('hidden');
+            if (menuTl.reversed()) {
+              menuTl.play();
+              gsap.to(btn, { rotation: 90, scale: 0.9, duration: 0.3, ease: 'power2.out' });
+            } else {
+              menuTl.reverse();
+              gsap.to(btn, { rotation: 0, scale: 1, duration: 0.3, ease: 'power2.out' });
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

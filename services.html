@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-[#000000] text-[#F5F5F5] scroll-smooth antialiased">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Premium Plumbing Services in Randburg | KB Plumbing ZA</title>
+    <meta name="description" content="Expert plumbing services in Randburg, South Africa. KB Plumbing offers water heating, solar geyser integration, structural renovations, and 24/7 emergency maintenance.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Premium Plumbing Services in Randburg | KB Plumbing ZA">
+    <meta property="og:description" content="Expert plumbing services in Randburg, South Africa. KB Plumbing offers water heating, solar geyser integration, structural renovations, and 24/7 emergency maintenance.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.kbplumbing.co.za/services.html">
+    <meta property="og:image" content="https://res.cloudinary.com/db7ddka03/image/upload/v1773820291/f40oqluesd8eepmaggxq.png">
+    <meta property="og:locale" content="en_ZA">
+    <meta property="og:site_name" content="KB Plumbing">
+
+    <!-- Local SEO Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Plumber",
+        "name": "KB Plumbing",
+        "image": "https://res.cloudinary.com/db7ddka03/image/upload/v1773820291/f40oqluesd8eepmaggxq.png",
+        "@id": "https://www.kbplumbing.co.za",
+        "url": "https://www.kbplumbing.co.za/services.html",
+        "telephone": "+27760951537",
+        "email": "info@company.co.za",
+        "description": "Expert plumbing services in Randburg, South Africa. KB Plumbing offers water heating, solar geyser integration, structural renovations, and 24/7 emergency maintenance.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Randburg",
+          "addressRegion": "Gauteng",
+          "addressCountry": "ZA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "-26.0936",
+          "longitude": "28.0064"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Randburg"
+        },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        },
+        "priceRange": "$$"
+      }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#C0C0C0',
+              secondary: '#808080',
+              accent: '#FFFFFF',
+              dark: '#000000',
+              light: '#F5F5F5'
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              display: ['Syne', 'sans-serif']
+            }
+          }
+        }
+      }
+    </script>
+    
+    <style>
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #000000;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #333333;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #555555;
+      }
+    </style>
+  </head>
+  <body class="font-sans selection:bg-[#C0C0C0] selection:text-[#000000] overflow-x-hidden">
+    <header class="fixed w-full z-50 top-0 transition-all duration-300 bg-[#000000]/90 md:bg-[#000000]/70 backdrop-blur-2xl border-b border-white/10">
+      <div class="container mx-auto px-6 h-20 md:h-24 flex items-center justify-between">
+        <a href="index.html" class="flex items-center relative z-10 hover:opacity-80 transition-opacity">
+          <img src="https://res.cloudinary.com/db7ddka03/image/upload/v1773820291/f40oqluesd8eepmaggxq.png" alt="KB Plumbing Logo - Premium Plumbing Services in Randburg" class="h-8 sm:h-10 md:h-12 w-auto mix-blend-lighten filter grayscale contrast-125 brightness-150">
+        </a>
+        <nav class="hidden md:flex space-x-8 text-sm font-semibold">
+          <a href="index.html" class="text-white hover:text-accent transition-colors">Home</a>
+          <a href="about.html" class="text-white hover:text-accent transition-colors">About Us</a>
+          <a href="services.html" class="text-white hover:text-accent transition-colors">Services</a>
+          <a href="emergency.html" class="text-white hover:text-accent transition-colors">Emergency & Leak Detection</a>
+          <a href="contact.html" class="text-white hover:text-accent transition-colors">Contact Us</a>
+        </nav>
+        <button id="mobile-menu-btn" class="md:hidden text-white relative z-10 focus:outline-none" aria-label="Toggle Mobile Menu">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-[#000000]/95 backdrop-blur-xl border-b border-white/10 flex-col py-6 px-6 gap-6 shadow-2xl">
+        <a href="index.html" class="text-white hover:text-accent transition-colors text-lg font-semibold">Home</a>
+        <a href="about.html" class="text-white hover:text-accent transition-colors text-lg font-semibold">About Us</a>
+        <a href="services.html" class="text-white hover:text-accent transition-colors text-lg font-semibold">Services</a>
+        <a href="emergency.html" class="text-white hover:text-accent transition-colors text-lg font-semibold">Emergency & Leak Detection</a>
+        <a href="contact.html" class="text-white hover:text-accent transition-colors text-lg font-semibold">Contact Us</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Section 1: Minimized Page Header -->
+      <section class="relative pt-32 pb-16 md:pt-48 md:pb-24 border-b border-white/10 bg-[#000000] overflow-hidden">
+        <div class="absolute top-0 right-0 w-[50vw] h-[50vw] bg-gradient-to-bl from-[#808080] to-[#000000] mix-blend-screen blur-[120px] opacity-10 rounded-full pointer-events-none translate-x-1/3 -translate-y-1/3"></div>
+        <div class="container mx-auto px-6 relative z-10">
+          <div class="flex items-center gap-3 text-xs md:text-sm font-mono uppercase tracking-[0.2em] text-[#808080] mb-8 gs-fade">
+            <a href="index.html" class="hover:text-[#FFFFFF] transition-colors">Home</a>
+            <span class="w-8 h-[1px] bg-white/20"></span>
+            <span class="text-[#FFFFFF]">Services</span>
+          </div>
+          <h1 class="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-display font-black text-transparent bg-clip-text bg-gradient-to-br from-[#FFFFFF] to-[#808080] mb-6 tracking-tighter uppercase leading-[0.9] gs-fade">
+            Precision<br>Solutions.
+          </h1>
+          <p class="max-w-3xl text-lg md:text-2xl text-[#C0C0C0] font-light leading-relaxed border-l-2 border-[#808080] pl-6 gs-fade">
+            Delivering a full spectrum of high-tolerance plumbing architecture for residential estates, dynamic commercial hubs, and elite property management portfolios.
+          </p>
+        </div>
+      </section>
+
+      <!-- Section 2: Water Heating & Energy Efficiency -->
+      <section class="py-24 md:py-32 bg-[#020202] relative z-20">
+        <div class="container mx-auto px-6">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+            <div class="lg:col-span-4 flex flex-col gs-fade">
+              <span class="text-[#808080] text-xs font-mono mb-4 block tracking-[0.2em] uppercase">01 / Thermal Dynamics</span>
+              <h2 class="text-3xl md:text-5xl font-display font-bold text-[#FFFFFF] mb-6 tracking-tight leading-[1.1]">
+                Water Heating &<br><span class="text-[#808080]">Efficiency.</span>
+              </h2>
+              <p class="text-[#C0C0C0] font-light leading-relaxed mb-8">
+                Modern thermal regulation systems demand exact engineering. We optimize your energy consumption while ensuring rapid, reliable hot water delivery and strict compliance with national regulations.
+              </p>
+            </div>
+            <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="p-8 border border-white/10 bg-[#050505] rounded-[2rem] hover:border-[#808080] hover:bg-[#111111] transition-all duration-500 gs-card">
+                <h3 class="text-2xl font-display font-bold text-white mb-4">Geyser Systems</h3>
+                <p class="text-[#808080] text-sm leading-relaxed mb-6">Comprehensive maintenance, high-pressure diagnostics, and complete installation of sophisticated geyser networks.</p>
+                <ul class="text-[#C0C0C0] text-sm font-light space-y-2">
+                  <li class="flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#FFFFFF]"></span> Anode Replacements
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#FFFFFF]"></span> Element Upgrades
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#FFFFFF]"></span> Thermostat Calibration
+                  </li>
+                </ul>
+              </div>
+              <div class="p-8 border border-white/10 bg-[#050505] rounded-[2rem] hover:border-[#808080] hover:bg-[#111111] transition-all duration-500 gs-card">
+                <h3 class="text-2xl font-display font-bold text-white mb-4">Green Energy</h3>
+                <p class="text-[#808080] text-sm leading-relaxed mb-6">Sustainable integrations that dramatically reduce grid reliance while providing superior thermal performance.</p>
+                <ul class="text-[#C0C0C0] text-sm font-light space-y-2">
+                  <li class="flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#FFFFFF]"></span> Solar Geyser Arrays
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#FFFFFF]"></span> Heat Pump Integration
+                  </li>
+                  <li class="flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#FFFFFF]"></span> Retrofit Solutions
+                  </li>
+                </ul>
+              </div>
+              <div class="p-8 border border-white/10 bg-[#050505] rounded-[2rem] hover:border-[#808080] hover:bg-[#111111] transition-all duration-500 md:col-span-2 gs-card flex flex-col md:flex-row md:items-center justify-between gap-6">
+                <div>
+                  <h3 class="text-2xl font-display font-bold text-white mb-2">C.O.C. Certification</h3>
+                  <p class="text-[#808080] text-sm leading-relaxed max-w-lg">Legally compliant Certificates of Compliance for property transfers and insurance validation. Executed by our elite PIRB-registered practitioners.</p>
+                </div>
+                <div class="w-12 h-12 rounded-full border border-[#FFFFFF]/20 flex items-center justify-center text-[#FFFFFF] shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: General Maintenance & Installations -->
+      <section class="py-24 md:py-32 bg-[#000000] border-t border-white/10 overflow-hidden relative">
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.02] select-none">
+          <span class="text-[20vw] font-display font-black whitespace-nowrap">MAINTAIN</span>
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+          <div class="text-center max-w-3xl mx-auto mb-16 md:mb-20 gs-fade">
+            <span class="text-[#808080] text-xs font-mono mb-4 block tracking-[0.2em] uppercase">02 / Core Operations</span>
+            <h2 class="text-3xl md:text-5xl font-display font-bold text-[#FFFFFF] mb-6 tracking-tight">
+              General Maintenance <span class="text-[#808080]">& Installations</span>
+            </h2>
+            <p class="text-[#C0C0C0] font-light leading-relaxed">
+              From minor aesthetic hardware upgrades to critical functional repairs, our general maintenance division operates with the same exacting standards as our high-end architectural projects.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="group p-8 md:p-10 border border-white/10 bg-gradient-to-b from-[#0A0A0A] to-[#000000] rounded-[2rem] hover:-translate-y-2 hover:border-[#C0C0C0]/50 transition-all duration-500 gs-card">
+              <div class="text-4xl md:text-5xl font-display font-black text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] to-[#333333] mb-6 opacity-50 group-hover:opacity-100 transition-opacity">01</div>
+              <h3 class="text-xl font-display font-bold text-white mb-3">Hardware Repairs</h3>
+              <p class="text-[#808080] text-sm leading-relaxed">Precision fixes for leaking taps, malfunctioning mixers, and compromised valves to preserve water and prevent structural damage.</p>
+            </div>
+            <div class="group p-8 md:p-10 border border-white/10 bg-gradient-to-b from-[#0A0A0A] to-[#000000] rounded-[2rem] hover:-translate-y-2 hover:border-[#C0C0C0]/50 transition-all duration-500 gs-card">
+              <div class="text-4xl md:text-5xl font-display font-black text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] to-[#333333] mb-6 opacity-50 group-hover:opacity-100 transition-opacity">02</div>
+              <h3 class="text-xl font-display font-bold text-white mb-3">Sanitary Systems</h3>
+              <p class="text-[#808080] text-sm leading-relaxed">Comprehensive servicing of leaking or running toilets, replacing flush mechanisms, and unblocking localized drainage issues.</p>
+            </div>
+            <div class="group p-8 md:p-10 border border-white/10 bg-gradient-to-b from-[#0A0A0A] to-[#000000] rounded-[2rem] hover:-translate-y-2 hover:border-[#C0C0C0]/50 transition-all duration-500 gs-card">
+              <div class="text-4xl md:text-5xl font-display font-black text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] to-[#333333] mb-6 opacity-50 group-hover:opacity-100 transition-opacity">03</div>
+              <h3 class="text-xl font-display font-bold text-white mb-3">Appliance Setups</h3>
+              <p class="text-[#808080] text-sm leading-relaxed">Flawless water supply and drainage integration for dishwashers, washing machines, and smart-fridge water filtration points.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Renovations & Construction -->
+      <section class="py-24 md:py-32 bg-[#050505] border-t border-white/10">
+        <div class="container mx-auto px-6">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-20 items-center">
+            <div class="md:col-span-12 lg:col-span-6 order-2 lg:order-1 relative gs-fade-right">
+              <div class="absolute inset-0 bg-gradient-to-tr from-[#C0C0C0]/10 to-transparent blur-3xl rounded-full"></div>
+              <div class="grid grid-cols-2 gap-4 relative z-10">
+                <div class="aspect-square rounded-[2rem] border border-white/10 bg-[#000000] p-6 flex flex-col justify-end overflow-hidden group">
+                  <div class="w-full h-[1px] bg-gradient-to-r from-[#FFFFFF] to-transparent mb-auto origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-700"></div>
+                  <h4 class="text-lg md:text-xl font-display font-bold text-white">Bathroom<br>Alterations</h4>
+                </div>
+                <div class="aspect-square rounded-[2rem] border border-white/10 bg-[#000000] p-6 flex flex-col justify-end overflow-hidden group translate-y-8">
+                  <div class="w-full h-[1px] bg-gradient-to-r from-[#FFFFFF] to-transparent mb-auto origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-700"></div>
+                  <h4 class="text-lg md:text-xl font-display font-bold text-white">Kitchen<br>Redesigns</h4>
+                </div>
+                <div class="col-span-2 aspect-[2/1] rounded-[2rem] border border-white/10 bg-[#000000] p-6 flex flex-col justify-end overflow-hidden group mt-4 md:mt-8">
+                  <div class="w-full h-[1px] bg-gradient-to-r from-[#FFFFFF] to-transparent mb-auto origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-700"></div>
+                  <h4 class="text-lg md:text-xl font-display font-bold text-white">Structural<br>Plumbing Routing</h4>
+                </div>
+              </div>
+            </div>
+            <div class="md:col-span-12 lg:col-span-6 order-1 lg:order-2 gs-fade-left">
+              <span class="text-[#808080] text-xs font-mono mb-4 block tracking-[0.2em] uppercase">03 / Architectural</span>
+              <h2 class="text-3xl md:text-5xl font-display font-bold text-[#FFFFFF] mb-6 tracking-tight">
+                Renovations &<br>Construction.
+              </h2>
+              <p class="text-[#C0C0C0] font-light leading-relaxed mb-8">
+                Transforming spaces requires more than just replacing fixtures. We handle moderate to complex structural plumbing alterations, ensuring new bathroom and kitchen layouts are backed by flawless sub-surface engineering.
+              </p>
+              <div class="flex items-center gap-4 text-[#808080] text-sm font-mono uppercase tracking-widest">
+                <svg class="w-6 h-6 text-[#FFFFFF]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                </svg>
+                <span>Residential & Commercial Grading</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Value Add 'Tips & Advice' -->
+      <section class="py-32 md:py-40 bg-[#000000] border-t border-white/10 relative overflow-hidden">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80vw] h-[80vw] md:w-[40vw] md:h-[40vw] bg-gradient-to-tr from-[#808080]/20 to-[#FFFFFF]/5 blur-[150px] rounded-full pointer-events-none"></div>
+        <div class="container mx-auto px-6 relative z-10">
+          <div class="max-w-4xl mx-auto border border-white/20 bg-[#050505]/80 backdrop-blur-xl p-8 md:p-16 rounded-[2rem] text-center shadow-[0_0_50px_rgba(255,255,255,0.03)] gs-scale">
+            <div class="w-16 h-16 mx-auto rounded-full bg-[#FFFFFF] text-[#000000] flex items-center justify-center mb-8">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <h2 class="text-3xl md:text-5xl font-display font-black text-[#FFFFFF] mb-6 uppercase tracking-tight">
+              The 10-Month Rule
+            </h2>
+            <p class="text-lg md:text-xl text-[#808080] font-light leading-relaxed mb-8">
+              Preventative maintenance is the ultimate cost-saving strategy. Due to South Africa's water quality, <strong class="text-[#FFFFFF] font-medium">geyser sacrificial anodes degrade rapidly</strong>. 
+            </p>
+            <p class="text-base md:text-lg text-[#C0C0C0] font-light leading-relaxed mb-10">
+              Replacing your anode every 10 to 12 months prevents the inner tank from rusting, potentially extending your geyser's lifespan by years and saving you thousands in emergency burst replacements.
+            </p>
+            <a href="contact.html" class="inline-flex items-center justify-center px-8 py-4 bg-[#FFFFFF] text-[#000000] font-bold uppercase tracking-[0.2em] text-sm hover:bg-[#C0C0C0] transition-colors duration-500">
+              Book a Geyser Inspection
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pt-24 md:pt-32 pb-12 bg-[#000000] border-t border-white/10 overflow-hidden relative">
+      <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[100vw] md:w-[80vw] h-[50vh] bg-gradient-to-t from-[#C0C0C0]/5 to-transparent blur-[120px] pointer-events-none"></div>
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-24 md:mb-32">
+          <div class="col-span-1 md:col-span-12 lg:col-span-6 gs-footer-item">
+            <h2 class="text-5xl sm:text-6xl md:text-[7rem] font-display font-black text-white mb-8 md:mb-10 tracking-tighter leading-[0.9]">
+              LET'S TALK<br>PLUMBING.
+            </h2>
+            <a href="tel:0760951537" class="inline-block text-3xl sm:text-4xl md:text-6xl font-display font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#FFFFFF] to-[#808080] hover:to-[#FFFFFF] transition-all duration-500 mb-4">
+              076 095 1537
+            </a>
+          </div>
+          <div class="col-span-1 md:col-span-6 lg:col-span-3 flex flex-col gap-6 mt-4 gs-footer-item">
+            <h4 class="text-xs font-mono text-[#808080] uppercase tracking-[0.3em]">Location</h4>
+            <p class="text-base md:text-xl text-[#F5F5F5] font-light leading-relaxed">
+              Randburg,<br>Gauteng,<br>South Africa
+            </p>
+            <h4 class="text-xs font-mono text-[#808080] uppercase tracking-[0.3em] mt-4 md:mt-8">Digital</h4>
+            <a href="mailto:info@company.co.za" class="text-base md:text-xl text-[#F5F5F5] font-light hover:text-[#C0C0C0] transition-colors break-all">
+              info@company.co.za
+            </a>
+          </div>
+          <div class="col-span-1 md:col-span-6 lg:col-span-3 flex flex-col gap-6 mt-4 gs-footer-item">
+            <h4 class="text-xs font-mono text-[#808080] uppercase tracking-[0.3em]">Navigation</h4>
+            <div class="flex flex-col gap-4">
+              <nav class="hidden md:flex flex-col space-y-4 text-sm font-semibold">
+                <a href="index.html" class="text-white hover:text-accent transition-colors">Home</a>
+                <a href="about.html" class="text-white hover:text-accent transition-colors">About Us</a>
+                <a href="services.html" class="text-white hover:text-accent transition-colors">Services</a>
+                <a href="emergency.html" class="text-white hover:text-accent transition-colors">Emergency & Leak Detection</a>
+                <a href="contact.html" class="text-white hover:text-accent transition-colors">Contact Us</a>
+              </nav>
+              <div class="md:hidden flex flex-col gap-4 text-sm font-semibold">
+                <a href="index.html" class="text-white hover:text-[#C0C0C0] transition-colors">Home</a>
+                <a href="about.html" class="text-white hover:text-[#C0C0C0] transition-colors">About Us</a>
+                <a href="services.html" class="text-white hover:text-[#C0C0C0] transition-colors">Services</a>
+                <a href="emergency.html" class="text-white hover:text-[#C0C0C0] transition-colors">Emergency & Leak Detection</a>
+                <a href="contact.html" class="text-white hover:text-[#C0C0C0] transition-colors">Contact Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+          <img src="https://res.cloudinary.com/db7ddka03/image/upload/v1773820291/f40oqluesd8eepmaggxq.png" alt="KB Plumbing Logo - Plumbing Solutions South Africa" class="h-6 sm:h-8 w-auto mix-blend-lighten filter grayscale opacity-40 hover:opacity-100 transition-opacity duration-500">
+          <p class="text-[10px] sm:text-xs font-mono text-[#808080] tracking-widest uppercase text-center md:text-left">
+            © 2024 KB Plumbing. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Standard Fades
+        gsap.utils.toArray('.gs-fade').forEach(elem => {
+          gsap.fromTo(elem,
+            { y: 30, opacity: 0 },
+            { scrollTrigger: { trigger: elem, start: "top 85%" }, y: 0, opacity: 1, duration: 1, ease: "power3.out" }
+          );
+        });
+
+        // Card Staggers (Grouped by parent container)
+        gsap.utils.toArray('section').forEach(sec => {
+          const cards = sec.querySelectorAll('.gs-card');
+          if(cards.length > 0) {
+            gsap.fromTo(cards,
+              { y: 40, opacity: 0 },
+              { scrollTrigger: { trigger: cards[0], start: "top 80%" }, y: 0, opacity: 1, duration: 0.8, stagger: 0.15, ease: "power3.out" }
+            );
+          }
+        });
+
+        // Directional Fades
+        gsap.utils.toArray('.gs-fade-right').forEach(elem => {
+          gsap.fromTo(elem,
+            { x: -50, opacity: 0 },
+            { scrollTrigger: { trigger: elem, start: "top 80%" }, x: 0, opacity: 1, duration: 1.2, ease: "power3.out" }
+          );
+        });
+
+        gsap.utils.toArray('.gs-fade-left').forEach(elem => {
+          gsap.fromTo(elem,
+            { x: 50, opacity: 0 },
+            { scrollTrigger: { trigger: elem, start: "top 80%" }, x: 0, opacity: 1, duration: 1.2, ease: "power3.out" }
+          );
+        });
+
+        // Scale Up
+        gsap.utils.toArray('.gs-scale').forEach(elem => {
+          gsap.fromTo(elem,
+            { scale: 0.95, opacity: 0 },
+            { scrollTrigger: { trigger: elem, start: "top 85%" }, scale: 1, opacity: 1, duration: 1.2, ease: "back.out(1.2)" }
+          );
+        });
+
+        // Parallax Background Text
+        const bgText = document.querySelector('.select-none span');
+        if (bgText) {
+          gsap.to(bgText, {
+            xPercent: -15,
+            scrollTrigger: { trigger: bgText.parentElement.parentElement, start: "top bottom", end: "bottom top", scrub: 1 }
+          });
+        }
+
+        // Footer Animation
+        const footerItems = document.querySelectorAll('.gs-footer-item');
+        if(footerItems.length > 0) {
+          gsap.fromTo(footerItems,
+            { y: 40, opacity: 0 },
+            { scrollTrigger: { trigger: 'footer', start: "top 80%" }, y: 0, opacity: 1, duration: 1, stagger: 0.2, ease: "power3.out" }
+          );
+        }
+
+        // Ambient Glow Animation
+        gsap.to(document.querySelectorAll('.mix-blend-screen'), {
+          scale: 1.05, opacity: 0.15, duration: 4, yoyo: true, repeat: -1, ease: "sine.inOut"
+        });
+
+        // Mobile Menu Logic
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        if (btn && menu) {
+          const links = menu.querySelectorAll('a');
+          
+          gsap.set(menu, { clipPath: "inset(0 0 100% 0)", display: "none" });
+          gsap.set(links, { y: 30, opacity: 0 });
+
+          const menuTl = gsap.timeline({ paused: true, reversed: true });
+          menuTl.to(menu, { display: "flex", clipPath: "inset(0 0 0% 0)", duration: 0.6, ease: "power4.inOut" })
+                .to(links, { y: 0, opacity: 1, duration: 0.4, stagger: 0.05, ease: "power3.out" }, "-=0.2");
+
+          btn.addEventListener('click', () => {
+            menu.classList.remove('hidden');
+            if (menuTl.reversed()) {
+              menuTl.play();
+              gsap.to(btn, { rotation: 90, scale: 0.9, duration: 0.3, ease: "power2.out" });
+            } else {
+              menuTl.reverse();
+              gsap.to(btn, { rotation: 0, scale: 1, duration: 0.3, ease: "power2.out" });
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
